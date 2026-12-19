@@ -1,6 +1,4 @@
-# Set this to your real domain when you deploy, e.g. "https://shazan.dev/".
-# "/" keeps every link relative, so the site works on any host.
-baseurl = "/"
+baseurl = "https://msmshazan.github.io/"
 title = "Mohamed Shazan"
 theme = "coder-portfolio"
 locale = "en"
