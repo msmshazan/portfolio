@@ -1,9 +1,26 @@
-{{ define "og-title" }}
-  {{ .Title }} - {{ .Site.Title }}
-{{ end }}
-{{ define "title" }}
-  {{ .Title }} - {{ .Site.Title }}
-{{ end }}
 {{ define "content" }}
-  {{ partial "list.html" . }}
+<section class="container list-page">
+  <header class="page-head">
+    <h1>{{ if and (eq .Kind "section") (eq .Section "posts") }}Writing{{ else }}{{ .Title }}{{ end }}</h1>
+    {{ with .Content }}<div class="prose intro">{{ . }}</div>{{ end }}
+  </header>
+
+  {{ if eq .Kind "taxonomy" }}
+    <ul class="term-list">
+      {{ range .Pages }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ len .Pages }}</span></li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    {{ $pages := .Paginator.Pages }}
+    {{ if $pages }}
+      <ul class="post-list">
+        {{ range $pages }}{{ partial "post-list-item.html" . }}{{ end }}
+      </ul>
+      {{ partial "pagination.html" . }}
+    {{ else }}
+      <p class="empty">No posts yet.</p>
+    {{ end }}
+  {{ end }}
+</section>
 {{ end }}

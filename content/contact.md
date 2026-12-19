@@ -1,9 +1,11 @@
 +++
 title = "Contact"
 slug = "contact"
-description = "contact"
+description = "How to reach Mohamed Shazan by email, GitHub or LinkedIn."
 +++
 
-## Want to Contact me?
+I'm open to questions, suggestions and interesting problems.
 
-Have questions or suggestions? Feel free to [Email me](mailto:msmshazan1@gmail.com) or [ask me on Twitter](https://twitter.com/msm_shazan).
+- Email: [msmshazan1@gmail.com](mailto:msmshazan1@gmail.com)
+- GitHub: [msmshazan](https://github.com/msmshazan)
+- LinkedIn: [Mohamed Shazan](https://www.linkedin.com/in/mohamed-shazan-9b3245136/)

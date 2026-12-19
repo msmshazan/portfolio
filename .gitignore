@@ -1,0 +1,11 @@
+# hugo build output
+public/
+resources/
+.hugo_build.lock
+
+# local hugo binary
+tools/
+
+# editor / os noise
+.DS_Store
+Thumbs.db

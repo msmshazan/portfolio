@@ -1,0 +1,10 @@
+<li class="project">
+  <a class="project-link" href="{{ .url }}">
+    <div class="project-head">
+      <span class="project-title">{{ .name }}</span>
+      <span class="project-arrow" aria-hidden="true">&#8599;</span>
+    </div>
+    <span class="project-desc">{{ .description }}</span>
+    {{ with .stack }}<span class="project-stack">{{ delimit . " · " }}</span>{{ end }}
+  </a>
+</li>

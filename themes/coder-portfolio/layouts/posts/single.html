@@ -1,9 +1,30 @@
-{{ define "og-title" }}
-  {{ .Title }} - {{ .Site.Title }}
-{{ end }}
-{{ define "title" }}
-  {{ .Title }} - {{ .Site.Title }}
-{{ end }}
 {{ define "content" }}
-  {{ partial "post.html" . }}
+<div class="container">
+  <article class="post">
+    <header class="post-header">
+      <p class="post-meta-row">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span aria-hidden="true">&middot;</span>
+        <span>{{ .ReadingTime }} min read</span>
+      </p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="post-desc">{{ . }}</p>{{ end }}
+      {{ with .GetTerms "tags" }}
+      <ul class="tag-list">
+        {{ range . }}<li><a href="{{ .RelPermalink }}">#{{ lower .LinkTitle }}</a></li>{{ end }}
+      </ul>
+      {{ end }}
+    </header>
+
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    <nav class="post-nav" aria-label="Post navigation">
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}">&larr; {{ .Title }}</a>{{ end }}
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} &rarr;</a>{{ end }}
+      <a class="back-link" href="{{ "/posts/" | relLangURL }}">/back to writing</a>
+    </nav>
+  </article>
+</div>
 {{ end }}

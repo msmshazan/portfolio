@@ -1,77 +1,59 @@
-baseurl = "https://shazan.ml/" # Hostname (and path) to the root.
-title = "Mohamed Shazan" # Site title.
-theme = "coder-portfolio" # Set the theme.
-languagecode = "en" # The site’s language code used to generate RSS.
-defaultcontentlanguage = "en" # The default content language.
-hideCopyright = true
-paginate = 20 # Default number of pages per page in pagination.
-hideCredits = true
-pygmentsstyle = "b2" # Color-theme or style for syntax highlighting.
-pygmentscodefences = true # Enable code fence background highlighting.
-pygmentscodefencesguesssyntax = true # Enable syntax guessing for code fences without specified language.
-pygmentsUseClasses = true # new add
-disqusShortname = "mohamed_shazan" # Enable or disable Disqus.
+# Set this to your real domain when you deploy, e.g. "https://shazan.dev/".
+# "/" keeps every link relative, so the site works on any host.
+baseurl = "/"
+title = "Mohamed Shazan"
+theme = "coder-portfolio"
+locale = "en"
+defaultcontentlanguage = "en"
 
-[params] # theme parameters
-    author = "Mohamed Shazan" # Author's name.
-    info = "Problem Solver,Programmer,Tech Enthusiast" # Author's job title or info.
-    description = "Mohamed Shazan's website" # Site description.
-    keywords = "blog,developer,personal,technology" # Site keywords.
-    avatarurl = "images/avatar.jpg" # Contain the path of the optionnal avatar in the static folder.
+[pagination]
+  pagerSize = 20
 
-    
-    # Whether you want to hide copyright and credits in the footer.
-    hideCredits = false
-    hideCopyright = false
+# Only the site and the blog section get feeds, not every tag and category.
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+  taxonomy = ["html"]
+  term = ["html"]
 
-    # Custom CSS
-    custom_css = []
+[markup.highlight]
+  noClasses = false
 
-    # Alignment of Mobile Menu items
-    itemscentered = true
-
-    # RTL support
-    rtl = false
-
-    # Bottom sns share
-    snsShare = true # new add
-    # Popular sns share
-    # if you want add sns. please message!
-    enableTwitterShare = true  # new add
-    enableFacebookShare = true # new add
-    enableLinkedInShare = true # new add
-
-
-    # Multilanguage mode
-    langseparator = "|" # Separates menus from language selectors when site is multilingual.
+[params]
+  author = "Mohamed Shazan"
+  info = "Graphics, systems and game programmer"
+  description = "Mohamed Shazan, programmer working on realtime graphics, systems and games."
+  keywords = "developer,graphics programming,game development,systems programming"
+  avatarurl = "images/avatar.jpg"
 
 # Social links
 [[params.social]]
-    name = "Github"
-    icon = "fab fa-github"
-    weight = 1
-    url = "https://github.com/msmshazan/"
+  name = "GitHub"
+  weight = 1
+  url = "https://github.com/msmshazan/"
 [[params.social]]
-    name = "Twitter"
-    icon = "fab fa-twitter"
-    weight = 2
-    url = "https://twitter.com/msm_shazan/"
+  name = "LinkedIn"
+  weight = 2
+  url = "https://www.linkedin.com/in/mohamed-shazan-9b3245136/"
 [[params.social]]
-    name = "LinkedIn"
-    icon = "fab fa-linkedin"
-    weight = 3
-    url = "https://www.linkedin.com/in/mohamed-shazan-9b3245136/"
+  name = "Email"
+  weight = 3
+  url = "mailto:msmshazan1@gmail.com"
 
 # Menu links
 [[menu.main]]
-    name = "Blog"
-    weight = 2
-    url  = "posts"
+  name = "About"
+  weight = 1
+  url = "about/"
 [[menu.main]]
-    name = "About"
-    weight = 2
-    url = "about"
+  name = "Projects"
+  weight = 2
+  url = "projects/"
 [[menu.main]]
-    name = "Projects"
-    weight = 1
-    url = "projects"
+  name = "Writing"
+  weight = 3
+  url = "posts/"
+[[menu.main]]
+  name = "Contact"
+  weight = 4
+  url = "contact/"

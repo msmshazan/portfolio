@@ -1,0 +1,65 @@
+[[project]]
+name = "ShaderEdit"
+description = "Shader playground for learning computer graphics with HLSL"
+stack = ["C#", "HLSL"]
+url = "https://github.com/msmshazan/ShaderEdit"
+
+[[project]]
+name = "sdl_software_renderer"
+description = "Software rasterizer built on SDL"
+stack = ["C", "SDL"]
+url = "https://github.com/msmshazan/sdl_software_renderer"
+
+[[project]]
+name = "bgfx-cs"
+description = "C# bindings for the bgfx rendering library"
+stack = ["C#", "bgfx"]
+url = "https://github.com/msmshazan/bgfx-cs"
+
+[[project]]
+name = "MonogameSpriteQuadTest"
+description = "Sprite drawing with instancing in MonoGame"
+stack = ["C#", "MonoGame"]
+url = "https://github.com/msmshazan/MonogameSpriteQuadTest"
+
+[[project]]
+name = "TexturePacker"
+description = "Small texture atlas generator"
+stack = ["C#"]
+url = "https://github.com/msmshazan/TexturePacker"
+
+[[project]]
+name = "Mandrelbot-Visualizer"
+description = "Mandelbrot visualizer"
+stack = ["C"]
+url = "https://github.com/msmshazan/Mandrelbot-Visualizer"
+
+[[project]]
+name = "GDSonic"
+description = "Framework for Sonic-style games in Godot"
+stack = ["GDScript", "Godot"]
+url = "https://github.com/msmshazan/GDSonic"
+
+[[project]]
+name = "NDS-Toolkit"
+description = "Tooling for the Nintendo DS"
+stack = ["C#"]
+url = "https://github.com/msmshazan/NDS-Toolkit"
+
+[[project]]
+name = "ImForms"
+description = "Immediate-mode forms UI library"
+stack = []
+url = "https://github.com/HMNBadBoyz/ImForms"
+
+[[project]]
+name = "libobs"
+description = "Windows x64 libobs build work"
+stack = ["C"]
+url = "https://github.com/msmshazan/libobs"
+
+[[project]]
+name = "steam_inventory"
+description = "CS:GO and Steam inventory tracker"
+stack = ["C#"]
+url = "https://github.com/msmshazan/steam_inventory"

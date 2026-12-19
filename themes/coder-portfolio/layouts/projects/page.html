@@ -1,0 +1,14 @@
+{{ define "content" }}
+<section class="container list-page">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose intro">{{ . }}</div>{{ end }}
+  </header>
+
+  {{ with hugo.Data.projects.project }}
+    <ul class="project-list">
+      {{ range . }}{{ partial "project-item.html" . }}{{ end }}
+    </ul>
+  {{ end }}
+</section>
+{{ end }}

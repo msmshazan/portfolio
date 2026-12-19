@@ -1,0 +1,10 @@
+<li class="post-item">
+  <a href="{{ .RelPermalink }}">
+    {{ if not .Date.IsZero }}<time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}
+    <div class="post-main">
+      <h2 class="post-title">{{ .Title }}</h2>
+      {{ with .Description }}<span class="post-desc">{{ . }}</span>{{ end }}
+    </div>
+    <span class="post-meta">{{ .ReadingTime }} min</span>
+  </a>
+</li>

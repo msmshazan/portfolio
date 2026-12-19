@@ -1,26 +1,25 @@
 +++
 title = "About Shazan"
 slug = "about"
-description = "about"
+description = "Mohamed Shazan, a programmer working on graphics, systems and games."
 +++
 
-## Introduction
+I'm Mohamed Shazan, a programmer. I like hard problems and I try to solve them with the least code that works.
 
-I am a problem solver and an aspiring programmer. I want to solve problems efficiently. Mostly interested in realtime graphics programming, distributed systems, web browser internals, game development and code optimization.
+Most of my time goes to realtime graphics, distributed systems, web browser internals, game development, code optimization, data-oriented design, databases and CPU architecture. Most of my code is on [GitHub](https://github.com/msmshazan).
 
-## Knowledgable Technologies 
+## Languages
 
-MS Excel, OpenGL, DirectX, WPF, Power BI, NUnit , XUnit, Google Test framework, Winforms , ASP .Net Core , Win32 APIs , Android , Flutter , SQL  Server, Postgres , Sqlite , Linux APIs , Git , d3.js , XNA , Monogame , SDL , Unity 
+C, C#, C++, Go, JavaScript, TypeScript, Python, PHP, Dart, Java, Lua, SQL, DAX
 
-## Knowledgeable Languages
+## Graphics and games
 
-C , C# , C++, Golang , Javascript , Typescript, Python , PHP , Dart , Java, Lua , SQL , DAX
+OpenGL, DirectX, HLSL, bgfx, SDL, MonoGame, XNA, Unity, Godot
 
-## Technical Interests
+## Backend and data
 
-Distributed Systems, Network Programming , Data Oriented Design , Graphics Programming , Database Systems , Optimization , CPU architecture
+ASP.NET Core, SQL Server, PostgreSQL, SQLite, Power BI, MS Excel, d3.js
 
-## Github Stats
+## Tools
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=msmshazan&layout=compact)
-
+Git, NUnit, xUnit, Google Test, Win32 APIs, Linux APIs, WPF, WinForms, Android, Flutter

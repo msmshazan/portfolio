@@ -1,27 +1,27 @@
-+++ 
++++
 draft = false
 date = 2021-02-01T10:58:11+05:30
-title = "Simple tips to Optimize Web Site Performance"
-slug = "" 
-tags = [""]
-categories = [""]
-description = "Simple and short tips"
+title = "Simple tips to optimize website performance"
+slug = ""
+tags = ["web", "performance"]
+categories = ["web"]
+description = "Small changes that make a web page load faster"
 +++
 
-### Using CSS Sprites and reduce resource fetches in a website
+## Use CSS sprites to cut down resource fetches
 
-Ever noticed you do multiple fetches to get lots of icons and your site has to wait for all fetches to complete therefore increasing site startup time.
+Every icon on a page is usually a separate request. The browser has to wait for all of them before the page looks complete, so startup time grows with the number of images.
 
-To solve this images/icons are packed into a sprite sheet to reduce the number of image resources that need to be fetched in order to display a page.
+Packing the icons into one sprite sheet turns many image requests into one. Fewer requests, less waiting.
 
-For more technical details [Click Here](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Images/Implementing_image_sprites_in_CSS).
+More technical details are on [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Images/Implementing_image_sprites_in_CSS).
 
-### Using HTTP2 (HTTPS) over plaintext HTTP
+## Use HTTP/2 instead of plain HTTP
 
-HTTP2 uses a binary payload over the HTTP plaintext payload binary is faster for the browser to parser therefore faster for the browser to render
+HTTP/2 uses a binary payload. HTTP/1.1 uses a plaintext one. Binary is faster for the browser to parse, so it can render sooner. HTTP/2 also sends many requests over a single connection, which helps with the icon problem above.
 
-### Using a compression algorithm to compress assets sent over HTTP
+## Compress assets sent over HTTP
 
-This is usually a web server configuration most web servers do this by default if configured properly.
-Compression algorithms consists of gzip , bzip2 ,brotli with brotli being the best. 
-Chrome doesn't allow brotli over HTTP 1.1 or lower therefore making switching to HTTP2 an ideal solution.
+This is mostly web server configuration, and most servers can do it. The common algorithms are gzip, bzip2 and brotli, with brotli usually giving the smallest file.
+
+Chrome only accepts brotli over HTTPS, so serve the site over HTTPS to use it.
